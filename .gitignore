@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local build and release artifacts
+*.deb
+*.orig.tar.*
+release-*/
+artifacts/
+GitHub/
+
+# Private / local material
+chat-history/
+.freebuff/
+.env
+.env.*
+!.env.example
+
+# Local design and image-processing scratch material
+.tracework/
+logo-concepts/
+oyarsa-clock*
+rosette*
+preview.html
+digitise_rosette.py
+generate_emblem.py
+oyarsa-emblem.svg
+
+# Editors and temporary files
+*.swp
+*.swo
+*~
+.DS_Store

@@ -1,0 +1,8 @@
+# MTP and PTP devices (Android players and phones, cameras): give the user who is
+# logged in at the local seat access to the USB device. mtp-mount and mtp-mountd
+# open /dev/bus/usb directly, so they need this uaccess tag.
+ACTION!="add|change", GOTO="oyarsa_mtp_end"
+SUBSYSTEM!="usb", GOTO="oyarsa_mtp_end"
+ENV{DEVTYPE}!="usb_device", GOTO="oyarsa_mtp_end"
+ENV{ID_USB_INTERFACES}=="*:060101:*", TAG+="uaccess"
+LABEL="oyarsa_mtp_end"
